@@ -7,6 +7,7 @@ P={
 "bariatric-surgery":'<path d="M18 6v8c0 4-8 6-8 16a12 12 0 0 0 24 2c0-5 6-5 6-11s-6-9-12-7c-3 1-4-2-4-6V6"/><path d="M14 27h16" stroke-dasharray="2 3"/>',
 "dental":'<path d="M24 12c-4-5-16-6-16 7 0 6 3 8 4 15 1 6 5 9 7 3 1-4 2-8 5-8s4 4 5 8c2 6 6 3 7-3 1-7 4-9 4-15 0-13-12-12-16-7z"/>',
 "eye":'<path d="M4 24s8-13 20-13 20 13 20 13-8 13-20 13S4 24 4 24z"/><circle cx="24" cy="24" r="7"/><circle cx="24" cy="24" r="2"/>',
+"misdiagnosis":'<circle cx="20" cy="20" r="12"/><path d="M29 29l13 13"/><path d="M20 14v7M20 25v1"/>',
 "cancer-diagnosis":'<path d="M16 34h20M20 34c10 0 16-6 16-14 0-5-3-9-7-11"/><path d="M19 6l8 3-6 15-8-3z"/><path d="M10 42h28M24 34v8"/>',
 "road-accidents":'<path d="M18 6L6 42M30 6l12 36"/><path d="M24 8v6M24 20v7M24 33v9"/>',
 "work-accidents":'<path d="M6 32h36v5H6z"/><path d="M10 32v-5a14 14 0 0 1 28 0v5"/><path d="M20 14v11M28 14v11"/>',

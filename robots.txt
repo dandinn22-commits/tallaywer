@@ -31,6 +31,12 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: meta-webindexer
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 User-agent: *
 Allow: /
 Sitemap: https://tallawyer.com/sitemap.xml

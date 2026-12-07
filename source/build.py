@@ -187,7 +187,7 @@ def service_page(s, kind):
     if s["slug"]!="medical-malpractice": trail.append(parent)
     trail.append((s["h1"],""))
     ld = graph(BIZ, crumbs_ld(trail), faq_ld(s["faqs"]),
-      ({"@type":"Article","headline":s["h1"],"description":s["desc"],"author":{"@id":TAL_ID},"publisher":{"@id":OFFICE_ID},"datePublished":"2026-11-09","dateModified":"2026-11-10","inLanguage":"he"} if kind=="guide" else {"@type":"Service","name":s["h1"],"serviceType":s["kw"],"provider":{"@id":OFFICE_ID},"areaServed":"ישראל"}))
+      ({"@type":"Article","headline":s["h1"],"description":s["desc"],"author":{"@id":TAL_ID},"publisher":{"@id":OFFICE_ID},"datePublished":s.get("published","2026-11-09"),"dateModified":s.get("modified","2026-11-10"),"inLanguage":"he"} if kind=="guide" else {"@type":"Service","name":s["h1"],"serviceType":s["kw"],"provider":{"@id":OFFICE_ID},"areaServed":"ישראל"}))
     bc = "".join((f'<a href="{u}">{e(n)}</a><span>/</span>' if u else f'<span aria-current="page">{e(n)}</span>') for n,u in trail)
     mid=f'<aside class="mid"><p><strong>רוצים לדעת איך זה נוגע למקרה שלכם?</strong> שיחה קצרה יכולה להבהיר מה כדאי לבדוק.</p><a class="btn dark" href="tel:{PHONE_INTL}" data-ev="call">{ICON_PHONE}<span dir="ltr">{PHONE}</span></a></aside>'
     parts=[f"<section><h2>{e(x['h'])}</h2>{render_items(x['items'])}</section>" for x in s["sections"]]

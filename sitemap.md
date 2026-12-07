@@ -32,6 +32,7 @@
 - [התיישנות בתביעות רשלנות רפואית](statute-of-limitations.md)
 - [חוות דעת רפואית בתביעת רשלנות](medical-opinion.md)
 - [איך משיגים עותק של התיק הרפואי](medical-records.md)
+- [שלבי תביעת רשלנות רפואית](claim-process.md)
 
 ## מדיניות
 

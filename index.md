@@ -14,6 +14,7 @@
 - [רשלנות רפואית בטיפולי עיניים](eye.md)
 - [רשלנות רפואית באבחון שגוי או מאוחר](misdiagnosis.md)
 - [רשלנות רפואית בזיהום בבית חולים](hospital-infection.md)
+- [רשלנות רפואית בהיעדר הסכמה מדעת](informed-consent.md)
 - [רשלנות רפואית באיחור באבחון סרטן](cancer-diagnosis.md)
 - [עורכת דין תאונות דרכים](road-accidents.md)
 - [עורכת דין תאונות עבודה](work-accidents.md)

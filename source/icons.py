@@ -9,6 +9,7 @@ P={
 "eye":'<path d="M4 24s8-13 20-13 20 13 20 13-8 13-20 13S4 24 4 24z"/><circle cx="24" cy="24" r="7"/><circle cx="24" cy="24" r="2"/>',
 "misdiagnosis":'<circle cx="20" cy="20" r="12"/><path d="M29 29l13 13"/><path d="M20 14v7M20 25v1"/>',
 "hospital-infection":'<circle cx="24" cy="24" r="9"/><path d="M24 6v9M24 33v9M6 24h9M33 24h9M11 11l6 6M31 31l6 6M37 11l-6 6M17 31l-6 6"/>',
+"informed-consent":'<path d="M12 5h18l8 8v30H12z"/><path d="M30 5v8h8"/><path d="M18 20h14M18 26h10"/><path d="M18 36l3 3 7-7"/>',
 "cancer-diagnosis":'<path d="M16 34h20M20 34c10 0 16-6 16-14 0-5-3-9-7-11"/><path d="M19 6l8 3-6 15-8-3z"/><path d="M10 42h28M24 34v8"/>',
 "road-accidents":'<path d="M18 6L6 42M30 6l12 36"/><path d="M24 8v6M24 20v7M24 33v9"/>',
 "work-accidents":'<path d="M6 32h36v5H6z"/><path d="M10 32v-5a14 14 0 0 1 28 0v5"/><path d="M20 14v11M28 14v11"/>',

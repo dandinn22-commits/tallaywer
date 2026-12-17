@@ -19,6 +19,7 @@ P={
 "statute-of-limitations":'<path d="M12 5h24M12 43h24"/><path d="M15 5v8c0 6 9 8 9 11s-9 5-9 11v8M33 5v8c0 6-9 8-9 11s9 5 9 11v8"/><path d="M19 38c2-3 8-3 10 0"/>',
 "medical-opinion":'<path d="M10 5h22v38H10z"/><path d="M16 14h10M16 21h10M16 28h6"/><path d="M38 14l4 4-14 16-5 1 1-5z"/>',
 "claim-process":'<path d="M6 40h10v-9h10v-9h10v-9h6"/><circle cx="11" cy="34" r="2"/><circle cx="21" cy="25" r="2"/><circle cx="31" cy="16" r="2"/>',
+"compensation":'<circle cx="24" cy="24" r="18"/><path d="M17 31V18h6a5 5 0 0 1 5 5v5"/><path d="M31 17v13h-6a5 5 0 0 1-5-5v-5"/>',
 "medical-records":'<path d="M5 12h14l4 5h20v25H5z"/><path d="M24 24v11M18.500 29.500h11"/>',
 "contact":'<path d="M6 8h36v26H22l-9 8v-8H6z"/>',
 }

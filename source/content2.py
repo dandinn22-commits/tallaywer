@@ -124,6 +124,8 @@ KZ_WBIRTH="https://www.kolzchut.org.il/he/תביעה_בעקבות_לידת_אד�
 KZ_INSCLAIM="https://www.kolzchut.org.il/he/הגשת_תביעה_לחברת_הביטוח_לקבלת_תגמולי_ביטוח_בריאות"
 KZ_PENSION="https://www.kolzchut.org.il/he/הגשת_תביעה_לקצבת_נכות_מקרן_פנסיה_(פנסיית_נכות)"
 KZ_DUTY="https://www.kolzchut.org.il/he/חובת_הזהירות_של_רופא_כלפי_החולה"
+KZ_DAMAGE="https://www.kolzchut.org.il/he/נזק_בתביעת_רשלנות_רפואית"
+KZ_CLAIM="https://www.kolzchut.org.il/he/%D7%94%D7%92%D7%A9%D7%AA_%D7%AA%D7%91%D7%99%D7%A2%D7%AA_%D7%A8%D7%A9%D7%9C%D7%A0%D7%95%D7%AA_%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA"
 KZ_CAUSE="https://www.kolzchut.org.il/he/קשר_סיבתי"
 KZ_CONSENT="https://www.kolzchut.org.il/he/פגיעה_בזכות_לאוטונומיה_על_הגוף_מהווה_נזק_בר_פיצוי"
 GOV_INFECT="https://www.gov.il/he/departments/Units/infectious_diseases_and_infection_prevention"
@@ -146,6 +148,8 @@ SOURCES={
 "dental":[("כל זכות: חוות דעת מומחה רפואי בתביעת רשלנות רפואית",KZ_OPINION),("כל זכות: קבלת מידע מהרשומה הרפואית",KZ_REC)],
 "eye":[("כל זכות: חוות דעת מומחה רפואי בתביעת רשלנות רפואית",KZ_OPINION),("כל זכות: קבלת מידע מהרשומה הרפואית",KZ_REC)],
 "plastic-surgery":[("כל זכות: חובת הזהירות של רופא כלפי החולה",KZ_DUTY),("כל זכות: קבלת מידע מהרשומה הרפואית",KZ_REC)],
+"compensation":[("כל זכות: נזק בתביעת רשלנות רפואית",KZ_DAMAGE),("כל זכות: הגשת תביעת רשלנות רפואית",KZ_CLAIM),("כל זכות: קשר סיבתי",KZ_CAUSE),("כל זכות: פגיעה בזכות לאוטונומיה על הגוף",KZ_CONSENT)],
+"statute-of-limitations":[("כל זכות: הגשת תביעת רשלנות רפואית (כולל תקופת ההתיישנות)",KZ_CLAIM)],
 "claim-process":[("כל זכות: קבלת מידע מהרשומה הרפואית",KZ_REC),("כל זכות: חוות דעת מומחה רפואי בתביעת רשלנות רפואית",KZ_OPINION),("כל זכות: חובת הזהירות של רופא כלפי החולה",KZ_DUTY),("כל זכות: קשר סיבתי",KZ_CAUSE),("כל זכות: תלונה לנציב קבילות הציבור למקצועות רפואיים",KZ_KVILOT)],
 "bariatric-surgery":[("כל זכות: חוות דעת מומחה רפואי בתביעת רשלנות רפואית",KZ_OPINION),("כל זכות: קבלת מידע מהרשומה הרפואית",KZ_REC)],
 }

@@ -16,6 +16,9 @@ GA4 = "G-2MHX5KLL43"  # אנליטיקס מותקן ישירות. לא להוס�
 GTM = "GTM-N3TPVPSF"  # תגים של גוגל (אנליטיקס, אדס) מנוהלים בתוך GTM
 
 e = html.escape
+HMON=["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"]
+def hdate(d):
+    y,m,dd=d.split("-"); return f"{int(dd)} ב{HMON[int(m)-1]} {y}"
 shutil.rmtree(OUT, ignore_errors=True)
 os.makedirs(OUT + "/assets")
 
@@ -221,7 +224,7 @@ def service_page(s, kind):
 <div class="answer"><h2>בקצרה</h2><p>{e(s["short"])}</p></div>{first}{calc() if s.get("calc") else ""}{secs}{more}{laws}
 <section><h2>איך התהליך עובד</h2>{steps()}</section>
 <section><h2>שאלות נפוצות</h2>{faq_html(s["faqs"])}</section>
-<p class="byline">נכתב על ידי <a href="about.html">{NAME}</a>. עודכן בנובמבר 2026. מידע כללי שאינו מחליף ייעוץ משפטי.</p>
+<p class="byline">נכתב על ידי <a href="about.html">{NAME}</a>. עודכן ב-{hdate(s.get("modified","2026-11-10"))}. מידע כללי שאינו מחליף ייעוץ משפטי.</p>
 </article><aside class="side">{form(topic=s["eyebrow"])}</aside></div>
 <section class="wrap related"><h2>נושאים קשורים</h2><div class="rel-g">{relh}</div></section>
 '''+foot()
@@ -363,7 +366,7 @@ def md(p):
     o+=["## הבסיס המשפטי",""]+[f"- {l}" for l in LAWS[LAW_OF.get(p["slug"],"med")]]+[""]
     if SOURCES.get(p["slug"]): o+=["### מקורות",""]+[f"- [{t}]({u})" for t,u in SOURCES[p["slug"]]]+[""]
     o+=["## שאלות נפוצות",""] if False else []
-    o+=[f"נכתב על ידי עו\"ד טל אשכנזי (טל וולק אשכנזי). עודכן ב-10 בנובמבר 2026.",f"{NAME}, {ADDR}, טלפון {PHONE}. מידע כללי שאינו ייעוץ משפטי.",""]
+    o+=[f"נכתב על ידי עו\"ד טל אשכנזי (טל וולק אשכנזי). עודכן ב-{hdate(p.get('modified','2026-11-10'))}.",f"{NAME}, {ADDR}, טלפון {PHONE}. מידע כללי שאינו ייעוץ משפטי.",""]
     open(f"{OUT}/{p['slug']}.md","w",encoding="utf-8").write("\n".join(o))
 for p in SERVICES+GUIDES: md(p)
 def html2md(slug,title):

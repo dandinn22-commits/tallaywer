@@ -281,11 +281,17 @@ home+=f'''<section class="hero"><div class="wrap hero-g"><div class="hero-t">
 open(f'{OUT}/index.html','w',encoding='utf-8').write(home)
 
 pi_rows=[["תאונת דרכים","חברת הביטוח של הרכב, ובמקרים מסוימים קרנית","road-accidents"],["תאונה בעבודה או בדרך אליה","הביטוח הלאומי, ולפעמים גם המעסיק","work-accidents"],["מחלה או תאונה שפגעו ביכולת לעבוד","הביטוח הלאומי, וחברת הביטוח או קרן הפנסיה","disability-insurance"],["נכות שמגבילה את היום יום","הביטוח הלאומי","national-insurance"],["פוליסה פרטית: תאונות אישיות, מחלות קשות, סיעוד","חברת הביטוח","insurance-claims"],["טיפול רפואי","הרופא, בית החולים, קופת החולים או המבטח שלהם","medical-malpractice"]]
+PI_FAQ=[("אני אשם בתאונת הדרכים. מגיע לי פיצוי?","ברוב המקרים כן. נפגע גוף בתאונת דרכים זכאי בדרך כלל לפיצוי מחברת הביטוח של הרכב שבו נסע או שפגע בו, בלי להוכיח מי אשם. יש חריגים שדורשים בדיקה."),
+ ("נפגעתי בעבודה או בדרך אליה. למי פונים?","עובד שנפגע בעבודה או בדרך אליה זכאי להגיש תביעה למוסד לביטוח לאומי. לאחר הכרה אפשר לקבל דמי פגיעה עד 91 יום, ואם נקבעה נכות, גם מענק או קצבה. לעיתים אפשר גם לתבוע את המעסיק."),
+ ("כמה זמן יש להגיש תביעת נזקי גוף?","זה תלוי במסלול. תביעה על תאונת דרכים או על רשלנות רפואית מתיישנת ככלל כעבור 7 שנים. תביעה לחברת ביטוח לפי פוליסה מתיישנת בדרך כלל כעבור 3 שנים. לכן כדאי לבדוק את המועד מוקדם."),
+ ("אפשר לקבל גם קצבה מהביטוח הלאומי וגם פיצוי מתביעה?","כן, במקרים רבים, אך לעיתים הקצבה נלקחת בחשבון בחישוב הפיצוי."),
+ ("כמה עולה לפנות לבדיקה?","הבדיקה הראשונית ללא עלות, ושכר טרחה משולם רק במקרה של פיצוי. בתביעות של נפגעי תאונות דרכים ובתביעות לביטוח הלאומי על פגיעה בעבודה ועל נכות כללית, החוק מגביל את שכר הטרחה.")]
 pic=f'''<div class="answer"><h2>בקצרה</h2><p>נזקי גוף הם פגיעה גופנית או נפשית שנגרמה בתאונה, בעבודה או בטיפול רפואי. הדרך לפיצוי תלויה במקור הפגיעה: חברת ביטוח הרכב, הביטוח הלאומי, המעסיק, פוליסה פרטית או הגורם המטפל. לפעמים יש יותר ממסלול אחד, והסדר שבו פונים משפיע על הפיצוי.</p></div>
 <section><h2>למי פונים, לפי סוג הפגיעה</h2><div class="tbl"><table><thead><tr><th scope="col">מה קרה</th><th scope="col">ממי מבקשים פיצוי</th></tr></thead><tbody>'''+"".join(f'<tr><td><a href="{r[2]}.html">{e(r[0])}</a></td><td>{e(r[1])}</td></tr>' for r in pi_rows)+'''</tbody></table></div></section>
 <section><h2>מה כדאי לעשות כבר עכשיו</h2><ul class="ticks"><li>לקבל טיפול רפואי ולוודא שהאירוע מתועד</li><li>לשמור מסמכים רפואיים, קבלות ואישורים מהעבודה</li><li>לא לחתום על ויתור או הסדר לפני בדיקה</li><li>לבדוק את המועד האחרון להגשה, כי הוא שונה בין המסלולים</li></ul></section>
+<section><h2>שאלות נפוצות על נזקי גוף</h2>'''+faq_html(PI_FAQ)+'''</section>
 <section><h2>הנושאים</h2><div class="rel-g">'''+"".join(f'<a class="rel" href="{x["slug"]}.html">{icon(x["slug"])}<strong>{e(x["menu"])}</strong><span>{e(x["card"])}</span></a>' for x in oth)+'</div></section>'
-simple("personal-injury",'עורך דין נזקי גוף: תאונות, ביטוח לאומי וביטוח | טל אשכנזי','נפגעתם בתאונה, בעבודה או בטיפול רפואי? כך מבינים ממי מבקשים פיצוי ומה עושים עכשיו. בדיקה ראשונית ללא עלות. 053-619-9967.','עורכת דין נזקי גוף',pic,ld=graph(BIZ,crumbs_ld([("ראשי","./"),("נזקי גוף וביטוח","")])),with_form=True)
+simple("personal-injury",'עורך דין נזקי גוף: תאונות, ביטוח לאומי וביטוח | טל אשכנזי','נפגעתם בתאונה, בעבודה או בטיפול רפואי? כך מבינים ממי מבקשים פיצוי ומה עושים עכשיו. בדיקה ראשונית ללא עלות. 053-619-9967.','עורכת דין נזקי גוף',pic,ld=graph(BIZ,crumbs_ld([("ראשי","./"),("נזקי גוף וביטוח","")]),faq_ld(PI_FAQ)),with_form=True)
 
 aboutc=f'''<img class="about-photo" src="assets/tal.webp" alt="עו&quot;ד טל אשכנזי" width="1122" height="1402" decoding="async"><div class="answer"><p>עו"ד טל אשכנזי עוסקת בתביעות רשלנות רפואית ונזקי גוף, עם חמש שנות ניסיון (מספר רישיון 90780). המשרד נמצא בכצנלסון 97 בגבעתיים, ופונים אליו לקוחות מכל הארץ.</p></div>
 <section><h2>למה בחרתי בתחום</h2><p>אנשים מגיעים אליי אחרי תקופה קשה, ובדרך כלל בלי לדעת אם מה שקרה להם הוא טעות או גזירת גורל. התפקיד שלי מתחיל בלברר את זה ביושר.</p></section>
@@ -392,7 +398,8 @@ llm=[f"# {NAME}","",f"> עו\"ד טל אשכנזי (טל וולק אשכנזי),
 open(OUT+"/llms.txt","w",encoding="utf-8").write("\n".join(llm))
 if SITE_URL:
     pg=[f[:-5] for f in sorted(os.listdir(OUT)) if f.endswith(".html") and f!="thanks.html"]
-    open(OUT+"/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{SITE_URL}/{'' if p=='index' else p+'.html'}</loc></url>" for p in pg)+"</urlset>")
+    LASTMOD={x["slug"]:f"<lastmod>{x['modified']}</lastmod>" for x in SERVICES+GUIDES if x.get("modified")}; LASTMOD["personal-injury"]="<lastmod>2026-12-24</lastmod>"
+    open(OUT+"/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{SITE_URL}/{'' if p=='index' else p+'.html'}</loc>{LASTMOD.get(p,'')}</url>" for p in pg)+"</urlset>")
     AI_BOTS=["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Googlebot","Bingbot","meta-webindexer","meta-externalagent"]
     open(OUT+"/robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS)+f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n# גרסאות טקסט ומפת תוכן: {SITE_URL}/sitemap.md\n")
 else:

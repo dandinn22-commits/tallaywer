@@ -256,7 +256,7 @@ def tiles(items): return '<div class="tiles">'+"".join(f'<a class="tile" href="{
 # דף הבית
 def cells(lst): return "".join(f'<a class="cell" href="{s["slug"]}.html">{icon(s["slug"])}<h3>{e(s["menu"])}</h3><p>{e(s["card"])}</p><span class="go">קראו עוד</span></a>' for s in lst)
 home_faq=GENERAL_FAQ[:5]
-home=head('עו"ד טל אשכנזי | עורך דין רשלנות רפואית ונזקי גוף','עו"ד טל אשכנזי בודקת פניות של נפגעי רשלנות רפואית, תאונות וביטוח ומסבירה מה האפשרויות. בדיקה ראשונית ללא עלות, שכר טרחה רק אם מתקבל פיצוי. כצנלסון 97 גבעתיים. 053-619-9967.','index',graph(BIZ,faq_ld(home_faq),{"@type":"WebSite","name":NAME,"inLanguage":"he"} | ({"url":SITE_URL+"/","publisher":{"@id":OFFICE_ID}} if SITE_URL else {})))+nav()
+home=head('עו"ד טל אשכנזי | עורך דין רשלנות רפואית ונזקי גוף בגבעתיים','עו"ד טל אשכנזי בודקת פניות של נפגעי רשלנות רפואית, תאונות וביטוח ומסבירה מה האפשרויות. בדיקה ראשונית ללא עלות, שכר טרחה רק אם מתקבל פיצוי. כצנלסון 97 גבעתיים. 053-619-9967.','index',graph(BIZ,faq_ld(home_faq),{"@type":"WebSite","name":NAME,"inLanguage":"he"} | ({"url":SITE_URL+"/","publisher":{"@id":OFFICE_ID}} if SITE_URL else {})))+nav()
 PULSE='<svg class="pulse" aria-hidden="true" viewBox="0 0 1440 130" preserveAspectRatio="none" fill="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M0 86H470l16-10 16 10h26l12 18 20-96 20 116 14-38h30l18-14 18 14H1440"/></svg>'
 ruler=lambda n,lbl:f'<div class="r"><span class="r-l">{lbl}</span><div class="r-t"><i style="width:{n*10}%"></i></div><b>{n}</b></div>'
 axis="".join(f'<span style="right:{k*10}%">{k}</span>' for k in range(0,11))

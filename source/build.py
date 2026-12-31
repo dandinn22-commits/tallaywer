@@ -293,11 +293,25 @@ pic=f'''<div class="answer"><h2>בקצרה</h2><p>נזקי גוף הם פגיע�
 <section><h2>הנושאים</h2><div class="rel-g">'''+"".join(f'<a class="rel" href="{x["slug"]}.html">{icon(x["slug"])}<strong>{e(x["menu"])}</strong><span>{e(x["card"])}</span></a>' for x in oth)+'</div></section>'
 simple("personal-injury",'עורך דין נזקי גוף: תאונות, ביטוח לאומי וביטוח | טל אשכנזי','נפגעתם בתאונה, בעבודה או בטיפול רפואי? כך מבינים ממי מבקשים פיצוי ומה עושים עכשיו. בדיקה ראשונית ללא עלות. 053-619-9967.','עורכת דין נזקי גוף',pic,ld=graph(BIZ,crumbs_ld([("ראשי","./"),("נזקי גוף וביטוח","")]),faq_ld(PI_FAQ)),with_form=True)
 
-aboutc=f'''<img class="about-photo" src="assets/tal.webp" alt="עו&quot;ד טל אשכנזי" width="1122" height="1402" decoding="async"><div class="answer"><p>עו"ד טל אשכנזי עוסקת בתביעות רשלנות רפואית ונזקי גוף, עם חמש שנות ניסיון (מספר רישיון 90780). המשרד נמצא בכצנלסון 97 בגבעתיים, ופונים אליו לקוחות מכל הארץ.</p></div>
+ABOUT_SHORT='עו"ד טל אשכנזי (שם מלא: טל וולק אשכנזי) היא עורכת דין העוסקת ברשלנות רפואית ונזקי גוף, עם 5 שנות ניסיון ומספר רישיון 90780. המשרד נמצא בכצנלסון 97 בגבעתיים, ופונים אליה לקוחות מכל הארץ. הבדיקה הראשונית ללא עלות, ושכר טרחה משולם רק במקרה של פיצוי.'
+ABOUT_FACTS={"t":["פרט","מידע"],"r":[["שם","עו\"ד טל אשכנזי (טל וולק אשכנזי)"],["מספר רישיון","90780"],["תחומי עיסוק","רשלנות רפואית ונזקי גוף"],["ניסיון","5 שנים"],["כתובת המשרד",ADDR],["טלפון ווואטסאפ",PHONE],["מענה בטלפון",HOURS],["בדיקה ראשונית","ללא עלות"],["שכר טרחה","רק במקרה של פיצוי"],["אזור שירות","פונים לקוחות מכל הארץ"]]}
+ABOUT_FAQ=[
+ ("מי היא עו\"ד טל אשכנזי?",ABOUT_SHORT),
+ ("באילו תחומים עוסקת עו\"ד טל אשכנזי?","רשלנות רפואית, למשל בלידה, בהיריון, בניתוחים, בטיפולי שיניים ועיניים, באבחון שגוי או מאוחר ובטעות במתן תרופה, וכן נזקי גוף: תאונות דרכים, תאונות עבודה, ביטוח לאומי, אובדן כושר עבודה ותביעות ביטוח."),
+ ("מה קורה אחרי שפונים?","שיחה ישירה עם עורכת הדין. אבדוק את המקרה שלכם, אסביר בשפה פשוטה מה הזכויות והאפשרויות ומה המועדים, ואדאג שתקבלו את הליווי המשפטי המתאים."),
+ ("איך יוצרים קשר ומתי יש מענה?",f"בטלפון או בוואטסאפ {PHONE}, או בטופס שבאתר. מענה בטלפון {HOURS}. אפשר להתחיל בשיחת טלפון, בלי להגיע למשרד."),
+]
+def rel_list(lst): return '<ul class="ticks">'+"".join(f'<li><a href="{x["slug"]}.html">{e(x["h1"])}</a></li>' for x in lst)+'</ul>'
+aboutc=f'''<img class="about-photo" src="assets/tal.webp" alt="עו&quot;ד טל אשכנזי" width="1122" height="1402" decoding="async"><div class="answer"><h2>בקצרה</h2><p>{e(ABOUT_SHORT)}</p></div>
+<section><h2>פרטים עיקריים</h2>{render_items([ABOUT_FACTS])}</section>
 <section><h2>למה בחרתי בתחום</h2><p>אנשים מגיעים אליי אחרי תקופה קשה, ובדרך כלל בלי לדעת אם מה שקרה להם הוא טעות או גזירת גורל. התפקיד שלי מתחיל בלברר את זה ביושר.</p></section>
 <section><h2>איך אני עובדת</h2><ul class="ticks"><li>בודקת כל פנייה בעצמי ואומרת בכנות מה המצב, גם כשהוא לא פשוט</li><li>מסבירה בשפה פשוטה מה הזכויות ומה המועדים</li><li>עוזרת לאסוף את המסמכים החשובים</li><li>מכוונת לליווי המשפטי המתאים לכל מקרה</li></ul></section>
-<section><h2>תחומי עיסוק</h2><ul class="ticks"><li><a href="medical-malpractice.html">רשלנות רפואית</a></li><li><a href="road-accidents.html">תאונות דרכים</a></li><li><a href="work-accidents.html">תאונות עבודה</a></li><li><a href="national-insurance.html">ביטוח לאומי</a></li><li><a href="disability-insurance.html">אובדן כושר עבודה</a></li><li><a href="insurance-claims.html">תביעות ביטוח</a></li></ul></section>'''
-simple("about",'אודות עו"ד טל אשכנזי | רשלנות רפואית ונזקי גוף בגבעתיים','עו"ד טל אשכנזי, 5 שנות ניסיון ברשלנות רפואית ונזקי גוף. יחס אישי, הסברים ברורים. כצנלסון 97, גבעתיים.','אודות עו"ד טל אשכנזי',aboutc,with_form=True)
+<section><h2>רשלנות רפואית</h2>{rel_list(med)}</section>
+<section><h2>נזקי גוף וביטוח</h2><ul class="ticks"><li><a href="personal-injury.html">עורכת דין נזקי גוף</a></li></ul>{rel_list(oth)}</section>
+<section><h2>מדריכים</h2>{rel_list(GUIDES)}</section>
+<section><h2>שאלות על המשרד</h2>{faq_html(ABOUT_FAQ)}</section>'''
+ABOUT_LD=graph({"@type":"ProfilePage","@id":SITE_URL+"/about.html#page","url":SITE_URL+"/about.html","name":'אודות עו"ד טל אשכנזי',"inLanguage":"he","dateModified":"2026-12-31","mainEntity":{"@id":TAL_ID}},BIZ,faq_ld(ABOUT_FAQ),crumbs_ld([("ראשי","./"),('אודות עו"ד טל אשכנזי',"")]))
+simple("about",'אודות עו"ד טל אשכנזי | רשלנות רפואית ונזקי גוף בגבעתיים','עו"ד טל (וולק) אשכנזי, רישיון 90780, 5 שנות ניסיון ברשלנות רפואית ונזקי גוף. בדיקה ראשונית ללא עלות. כצנלסון 97, גבעתיים.','אודות עו"ד טל אשכנזי',aboutc,ld=ABOUT_LD,with_form=True)
 
 simple("faq",'שאלות ותשובות על רשלנות רפואית ונזקי גוף | עו"ד טל אשכנזי','תשובות לשאלות נפוצות על תביעות רשלנות רפואית, שכר טרחה, התיישנות ותהליך העבודה.','שאלות ותשובות',faq_html(GENERAL_FAQ),ld=graph(BIZ,faq_ld(GENERAL_FAQ),crumbs_ld([("ראשי","./"),("שאלות ותשובות","")])),with_form=True)
 
@@ -398,7 +412,7 @@ llm=[f"# {NAME}","",f"> עו\"ד טל אשכנזי (טל וולק אשכנזי),
 open(OUT+"/llms.txt","w",encoding="utf-8").write("\n".join(llm))
 if SITE_URL:
     pg=[f[:-5] for f in sorted(os.listdir(OUT)) if f.endswith(".html") and f!="thanks.html"]
-    LASTMOD={x["slug"]:f"<lastmod>{x['modified']}</lastmod>" for x in SERVICES+GUIDES if x.get("modified")}; LASTMOD["personal-injury"]="<lastmod>2026-12-24</lastmod>"
+    LASTMOD={x["slug"]:f"<lastmod>{x['modified']}</lastmod>" for x in SERVICES+GUIDES if x.get("modified")}; LASTMOD["personal-injury"]="<lastmod>2026-12-24</lastmod>"; LASTMOD["about"]="<lastmod>2026-12-31</lastmod>"
     open(OUT+"/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{SITE_URL}/{'' if p=='index' else p+'.html'}</loc>{LASTMOD.get(p,'')}</url>" for p in pg)+"</urlset>")
     AI_BOTS=["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Googlebot","Bingbot","meta-webindexer","meta-externalagent"]
     open(OUT+"/robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS)+f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n# גרסאות טקסט ומפת תוכן: {SITE_URL}/sitemap.md\n")
